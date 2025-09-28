@@ -1,0 +1,13 @@
+abrir prompt
+
+cd c:/Users/isaia/Downloads/Aula06-Django/Aula06-Django/meu_site
+
+
+depois ativar server 
+
+python manage.py runserver
+
+
+site para navegador
+
+http://127.0.0.1:8000/rpa/
